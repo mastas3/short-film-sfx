@@ -109,8 +109,9 @@ python3 scripts/sfx_studio.py render storyboard.json \
 | Skill | Role in Pipeline | Install |
 |---|---|---|
 | [`mastas3/nano-banana-character-bible`](https://github.com/mastas3/nano-banana-character-bible) | Lock character turnarounds, expressions & hex palettes | `npx skills add mastas3/nano-banana-character-bible` |
-| [`mastas3/nano-banana-video`](https://github.com/mastas3/nano-banana-video) | Direct 9:16 shorts, sprite loops, material swaps & 2.5D parallax | `npx skills add mastas3/nano-banana-video` |
+| [`mastas3/nano-banana-video`](https://github.com/mastas3/nano-banana-video) | Direct 9:16 shorts, 5 subtitle styles, sprite loops, material swaps & 2.5D parallax | `npx skills add mastas3/nano-banana-video` |
 | **`mastas3/short-film-sfx`** *(this repo)* | Sync procedural Foley, stereo SFX & auto-ducked music | `npx skills add mastas3/short-film-sfx` |
+| [`mastas3/short-film-director`](https://github.com/mastas3/short-film-director) | Orchestrate 15s–60s narrated, captioned episodes in any genre | `npx skills add mastas3/short-film-director` |
 
 ---
 
