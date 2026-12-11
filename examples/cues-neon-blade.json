@@ -1,0 +1,77 @@
+{
+  "title": "NEON BLADE",
+  "duration": 4.7,
+  "bed": "cyberpunk-pulse",
+  "bed_gain": 0.48,
+  "duck_amount": 0.55,
+  "seed": 42,
+  "cues": [
+    {
+      "time": 0.0,
+      "sfx": "rain-bed",
+      "duration": 1.5,
+      "gain": 0.65
+    },
+    {
+      "time": 1.03,
+      "sfx": "whip-whoosh",
+      "duration": 0.42,
+      "gain": 0.92,
+      "pan": -1.0
+    },
+    {
+      "time": 1.19,
+      "sfx": "blade-slash",
+      "duration": 0.65,
+      "gain": 0.92
+    },
+    {
+      "time": 2.07,
+      "sfx": "impact-hit",
+      "duration": 0.7,
+      "gain": 0.9
+    },
+    {
+      "time": 2.15,
+      "sfx": "impact-hit",
+      "duration": 0.75,
+      "gain": 0.95
+    },
+    {
+      "time": 2.19,
+      "sfx": "blade-slash",
+      "duration": 0.65,
+      "gain": 0.92
+    },
+    {
+      "time": 3.12,
+      "sfx": "impact-hit",
+      "duration": 0.7,
+      "gain": 0.9
+    },
+    {
+      "time": 3.2,
+      "sfx": "embers-bed",
+      "duration": 1.5,
+      "gain": 0.55
+    },
+    {
+      "time": 3.2,
+      "sfx": "impact-hit",
+      "duration": 0.75,
+      "gain": 0.95
+    },
+    {
+      "time": 3.2,
+      "sfx": "rain-bed",
+      "duration": 1.65,
+      "gain": 0.65
+    },
+    {
+      "time": 3.2,
+      "sfx": "sub-drop",
+      "duration": 1.1,
+      "gain": 0.85
+    }
+  ]
+}
